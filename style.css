@@ -1,0 +1,233 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+}
+.main{
+    background-image: url("bg.jpg");
+    height: 80vh;
+    background-position: center center;
+    background-size: max(1200px,100vw);
+    position: relative;
+}
+.main .box{
+    height: 80vh;
+    width: 100%;
+    opacity: 0.69;
+    background-color: black;
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 0;
+}
+
+nav{
+    max-width: 80vw;
+    height: 62px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav img{
+    color: red;
+    width: 114px;
+    position: relative;
+    z-index: 1;  /* isse lgega ki baahar aa gya*/
+}
+nav button{
+    position: relative;
+    z-index: 1;
+}
+
+.hero{
+    height: 100%;  
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    position: relative;
+    z-index: 1;
+    gap: 25px;
+    padding: 0 10px;
+}
+
+.hero> :nth-child(1){    /* aise bhi access kr skte kisi tag ke andr ke usko*/
+    font-weight: bold;  /* > ye lagane se it teams immedaite child nahi to input adn button bhi first child hote and wo bhi bade ho jaa rhe the*/
+    font-size: 48px;
+    text-align: center;
+}
+
+.hero :nth-child(2){
+    font-weight: 700;
+    font-size: 24px;
+    text-align: center;
+}
+
+.hero :nth-child(3){
+    font-weight: 400;
+    font-size: 20px;
+    text-align: center;
+}
+
+.seperation{ 
+    height: 3px;
+    background-color: rgb(57, 55, 55);
+}
+
+.btn{
+    padding: 10px 15px;
+    font-weight: 400;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.55);
+    border: 1px solid rgb(41, 39, 39);
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.btn-red{
+    background-color: red;
+    color: white;
+    padding: 3px 24px;
+    font-size: 20px;
+    border-radius: 4px;
+}
+.btn-red-sn{
+    background-color: red;
+    color: white;
+     
+}
+
+.hero-buttons{
+    display: flex;
+}
+.main input{
+    padding: 7px 101px 8px 14px;
+    font-size: 20px;
+    border-radius: 4px;
+    background-color: rgba(23,23,23,0.7);
+    border: 1px solid rgba(23,23,23,0.5);
+    color: white;
+}
+
+.first{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    max-width: 70vw;
+    margin: auto;
+    color: white;
+    margin-top: 10px;
+    padding: 20px;
+}
+
+.o{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.secImg{
+    position: relative;
+}
+.secImg img{
+    width: 250px;
+    height: 250px;
+    position: relative;
+}
+.secImg video{
+    position: absolute;
+    height:410px;
+    width: 350px;
+    top: -80px;
+    right: 10px;
+}
+
+section.first > div{
+    display: flex;
+    flex-direction: column;
+}
+.first > div :nth-child(1){
+    font-size: 48px;
+    font-weight: bolder;
+}
+.first > div :nth-child(2){
+    font-size: 24px;
+    font-weight: bolder;
+}
+
+.feq{
+    color: white;
+    text-align: center;
+    margin: 30px;
+    font-size: 34px;
+    font-weight: bolder;
+}
+
+
+.name{
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+    
+}
+.box{
+    border: 1px solid white;
+    background-color: rgb(46, 45, 45);
+    padding: 30px;
+    width: 80%;
+    margin: auto;
+    font-size: 25px;
+    font-weight: bolder;
+    cursor: pointer;
+    transition: all;
+    transition-duration: 0.1;
+    transition-timing-function: linear;
+}
+
+.box:hover{
+    background-color: rgb(68, 66, 66);
+}
+
+.foot1{
+    color: white;
+    text-align: center;
+    margin: 50px;
+    font-size: 20px;
+    font-weight: 400;
+}
+.again{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.last{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.here1{
+    width: 20%;
+    background-color: rgb(0, 0, 0,0.69);
+    color: white;
+    padding: 16px;
+}
+.here{
+    width: 20%;
+}
+
+html, body {
+    overflow-x: hidden;
+}
+
+.secImg img,
+.secImg video {
+    max-width: 100%;
+    height: auto;
+}
